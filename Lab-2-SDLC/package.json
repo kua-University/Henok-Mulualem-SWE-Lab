@@ -1,0 +1,21 @@
+{
+  "name": "kua-swe-lab-1",
+  "version": "1.0.0",
+  "description": "My first Git and GitHub laboratory exercise.\r This is my first Git branching exercise.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kua-University/Henok-Mulualem-SWE-Lab.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/kua-University/Henok-Mulualem-SWE-Lab/issues"
+  },
+  "homepage": "https://github.com/kua-University/Henok-Mulualem-SWE-Lab#readme"
+}

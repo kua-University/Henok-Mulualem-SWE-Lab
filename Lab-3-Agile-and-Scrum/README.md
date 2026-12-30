@@ -47,4 +47,8 @@ After completing this laboratory, students should be able to:
 
 This laboratory provides practical experience with Agile and Scrum concepts and strengthens the understanding of teamwork, sprint planning, and project organization in software engineering.
 
+## Proofs
+
+The proofs/ folder contains screenshots and images documenting the practical activities completed during this laboratory exercise.
+
 ---

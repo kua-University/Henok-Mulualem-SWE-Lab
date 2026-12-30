@@ -2,7 +2,8 @@
 
 University: Addis Ababa Science and Technology University (AASTU)  
 Department: Software Engineering  
-Student: Henok Mulualem  
+Student: Henok Mulualem Amare
+Student Id: ETS 0814/18
 GitHub Organization: Kua-University
 
 ## Repository Overview
@@ -13,23 +14,22 @@ It serves as a central place to organize, document, and maintain laboratory work
 
 ## Laboratory Exercises
 
-| Lab | Topic | Description |
-|---|---|---|
-| Lab 1 | Git and GitHub Basics | Introduction to Git, GitHub, version control, and branching |
-| Lab 2 | Software Development Life Cycle (SDLC) | Software development processes, exercises, and documentation |
-| Lab 3 | Agile and Scrum | Agile concepts, Scrum practices, and sprint planning |
+| Lab | Folder Name | Topic | Description |
+|---|---|---|---|
+| Lab 1 | Lab-1-Git-and-GitHub | Git and GitHub Basics | Introduction to version control and branching |
+| Lab 2 | Lab-2-SDLC | Software Development Life Cycle | Software development processes and documentation |
+| Lab 3 | Lab-3-Agile-and-Scrum | Agile and Scrum | Agile concepts, Scrum practices, and sprint planning |
 
 ## Repository Structure
 
 | Folder / File | Description |
 |---|---|
-| [Lab-1](Lab-1/) | Git and GitHub laboratory exercises |
+| [Lab-1-Git-and-GitHub](Lab-1-Git-and-GitHub/) | Git and GitHub laboratory exercises |
 | [Lab-2-SDLC](Lab-2-SDLC/) | SDLC exercises and related files |
-| [Lab-3](Lab-3/) | Agile and Scrum sprint planning materials |
+| [Lab-3-Agile-and-Scrum](Lab-3-Agile-and-Scrum/) | Agile and Scrum exercises, sprint planning, and proofs |
 | [Reports](Reports/) | Laboratory reports and documentation |
 | README.md | Main repository documentation |
 | .gitignore | Files and folders excluded from Git tracking |
-
 ## Lab Report
 
 The group laboratory report summarizes the challenges encountered while completing the laboratory exercises.

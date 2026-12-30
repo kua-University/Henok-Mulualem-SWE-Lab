@@ -2,8 +2,8 @@
 
 University: Addis Ababa Science and Technology University (AASTU)  
 Department: Software Engineering  
-Student: Henok Mulualem Amare
-Student Id: ETS 0814/18
+Student: Henok Mulualem Amare  
+Student ID: ETS 0814/18  
 GitHub Organization: Kua-University
 
 ## Repository Overview

@@ -1,8 +1,13 @@
 # Software Engineering Lab Repository
 
-University: Kua University  
-Department: Software Engineering  
-Student: Henok Mulualem Amare
+
+**University:** Addis Ababa Science and Technology University (AASTU)
+
+**Department:** Software Engineering
+
+**Student:** Henok Mulualem
+
+**GitHub Organization:** Kua-University
 
 ## Repository Overview
 

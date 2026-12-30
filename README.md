@@ -1,37 +1,38 @@
-Software Engineering Laboratory
+# Software Engineering Lab Repository
 
-Welcome to my Software Engineering Laboratory repository at Kua University.
-This repository contains laboratory exercises, practical implementations, software design diagrams, and reports completed as part of my Software Engineering coursework.
+University: Kua University  
+Department: Software Engineering  
+Student: Henok Mulualem Amare
 
-📚 Laboratory Contents
+## Repository Overview
 
-📂 Repository Structure
-Henok-Mulualem-SWE-Lab/
-├── README.md
-├── LABS-OVERVIEW.md
-├── .gitignore
-├── Lab-1/
-├── Lab-2-SDLC/
-├── Lab-3/
-└── Reports/
+This repository contains laboratory exercises and reports completed as part of the Software Engineering course.
 
-🛠️ Tools & Technologies
-Git and GitHub
-Visual Studio Code
-JavaScript
-ESLint
-Markdown
+## Laboratory Exercises
 
-🎯 Learning Objectives
-Understand version control and Git branching.
-Apply Software Engineering principles.
-Practice software design and documentation.
-Improve code quality using development tools.
-Develop practical programming skills.
+| Lab | Topic | Description |
+|---|---|---|
+| Lab 1 | Git and GitHub Basics | Introduction to Git, GitHub, and branching |
+| Lab 2 | Software Development Life Cycle (SDLC) | Exercises and documentation related to SDLC |
+| Lab 3 | Agile and Scrum | Sprint planning and supporting materials |
 
-👨‍🎓 Student Information
-Name: Henok Mulualem Amare
-Department: Software Engineering
-University: Kua University
+## Repository Structure
 
-Learning, practicing, and building through Software Engineering.
+| Folder / File | Description |
+|---|---|
+| Lab-1/ | Git and GitHub laboratory exercises |
+| Lab-2-SDLC/ | SDLC exercises and related files |
+| Lab-3/ | Agile and Scrum sprint planning materials |
+| Reports/ | Laboratory reports |
+| README.md | Main repository documentation |
+| .gitignore | Files and folders excluded from Git tracking |
+
+## Lab Report
+
+The group lab report summarizes the challenges encountered while completing the laboratory exercises.
+
+## Purpose
+
+The purpose of this repository is to organize, document, and submit Software Engineering laboratory work using GitHub.
+
+---

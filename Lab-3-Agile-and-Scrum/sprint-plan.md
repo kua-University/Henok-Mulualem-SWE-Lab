@@ -14,26 +14,26 @@ To plan the basic customer account and product browsing features of the E-commer
 
 ## 3. Selected User Stories
 
-| No. ||| User Story |
-|---|||---|
-| 1 ||| As a customer, I want to create an account so that I can access the website. |
-| 2 ||| As a customer, I want to log in so that I can use my account. |
-| 3 ||| As a customer, I want to search for products so that I can find items easily. |
-| 4 ||| As a customer, I want to view product details so that I can learn more about available products. |
+| No. | User Story |
+|-----|------------|
+| 1 | As a customer, I want to create an account so that I can access the website. |
+| 2 | As a customer, I want to log in so that I can use my account. |
+| 3 | As a customer, I want to search for products so that I can find items easily. |
+| 4 | As a customer, I want to view product details so that I can learn more about available products. |
 
 ## 4. Sprint Tasks and Estimates
 
-| No. ||| Task ||| Estimated Time ||| Priority |
-|---|||---|||---|||---|
-| 1 ||| Design registration form ||| 3 hours ||| High |
-| 2 ||| Implement input validation ||| 2 hours ||| High |
-| 3 ||| Save customer information ||| 4 hours ||| High |
-| 4 ||| Design login form ||| 2 hours ||| High |
-| 5 ||| Implement authentication ||| 4 hours ||| High |
-| 6 ||| Create product search field ||| 2 hours ||| Medium |
-| 7 ||| Implement product searching ||| 4 hours ||| Medium |
-| 8 ||| Design product details page ||| 3 hours ||| Medium |
-| **Total** ||| ||| **24 Hours** ||| |
+| No. | Task | Estimated Time | Priority |
+|-----|------|----------------|----------|
+| 1 | Design registration form | 3 hours | High |
+| 2 | Implement input validation | 2 hours | High |
+| 3 | Save customer information | 4 hours | High |
+| 4 | Design login form | 2 hours | High |
+| 5 | Implement authentication | 4 hours | High |
+| 6 | Create product search field | 2 hours | Medium |
+| 7 | Implement product searching | 4 hours | Medium |
+| 8 | Design product details page | 3 hours | Medium |
+| **Total** | | **24 Hours** | |
 
 ## 5. Team Coordination
 
@@ -43,11 +43,11 @@ The sprint activities are organized using Trello to help team members monitor ta
 
 The Trello board uses three task progress stages:
 
-| Board Column ||| Description |
-|---|||---|
-| To Do ||| Tasks that have not started. |
-| In Progress ||| Tasks currently being worked on. |
-| Done ||| Completed tasks. |
+| Board Column | Description |
+|--------------|-------------|
+| To Do | Tasks that have not started. |
+| In Progress | Tasks currently being worked on. |
+| Done | Completed tasks. |
 
 [View the E-commerce Website Trello Board](https://trello.com/invite/b/6b33d832c54cbfd2b0c28c93/ATTIb5c91cd1be944ab2d7be8e1baf066c4c945EE3FE/🛒-e-commerce-agile-mock-sprint)
 
